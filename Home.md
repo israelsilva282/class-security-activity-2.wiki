@@ -1,1 +1,1 @@
-Welcome to the class-security-activity-2 wiki!
+[Steganography](https://github.com/israelsilva282/class-security-activity-2/wiki/Steganography)
